@@ -338,7 +338,6 @@ dependencies {
     // Preferences
     implementation(libs.androidx.preference)
     implementation(libs.androidx.preference.ktx)
-    implementation(libs.androidx.security.crypto)
 
     //Android Media
     implementation(libs.juanitobananas.androidDmediaUtil)
